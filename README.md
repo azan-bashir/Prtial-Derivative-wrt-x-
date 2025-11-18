@@ -1,0 +1,1 @@
+# Prtial-Derivative-wrt-x-
